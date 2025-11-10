@@ -4,7 +4,7 @@
   "description": "专为越南用户打造的AI图像生成平台 - VietArt AI",
   "main": "index.js",
   "scripts": {
-    "dev": "next dev --turbo",
+    "dev": "next dev --turbo -p 3155",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
